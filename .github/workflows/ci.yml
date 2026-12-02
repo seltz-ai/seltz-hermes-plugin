@@ -44,8 +44,8 @@ jobs:
           fi
           echo "::notice::No plugin files yet, so there is nothing to validate."
 
-      # Dependabot ignores this action (see dependabot.yml), so bump the action
-      # and hermes-ref together by hand. This step fails if they differ.
+      # Renovate ignores this action (see .github/renovate.json), so bump the
+      # action and hermes-ref together by hand. This step fails if they differ.
       - name: Check the Hermes pins match
         run: |
           action=$(grep -oE 'plugin-validate@[0-9a-f]{40}' .github/workflows/ci.yml | cut -d@ -f2)
