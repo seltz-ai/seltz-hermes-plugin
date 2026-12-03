@@ -1,0 +1,11 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>seltz-ai/shared-workflows//renovate/default"],
+  "packageRules": [
+    {
+      "description": "The plugin-validate action and its hermes-ref input in ci.yml pin the same hermes-agent commit and move together by hand. CI fails if they differ.",
+      "matchDepNames": ["NousResearch/hermes-agent"],
+      "enabled": false
+    }
+  ]
+}
